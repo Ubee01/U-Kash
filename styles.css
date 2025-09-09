@@ -1,0 +1,235 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tenor+Sans&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background-color: #8e98a8;
+  font-family: poppins;
+  padding: 0 100px;
+}
+header {
+  padding: 1px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  p {
+    font-size: 20px;
+  }
+}
+
+.logo-img {
+  width: 150px;
+  height: auto;
+}
+.login-btns {
+  display: flex;
+  gap: 15px;
+
+  align-items: center;
+}
+
+.login {
+  padding: 8px 12px;
+  border: 1px solid rgb(167, 157, 138);
+  text-align: center;
+  border-radius: 40px;
+  max-width: 100px;
+  outline: none;
+}
+
+.welcome-balance {
+  display: flex;
+  justify-content: space-between;
+}
+.login-text {
+  font-size: 24px;
+}
+
+.login-date {
+  font-size: 20px;
+  color: #6f483d;
+}
+.bal-value {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+/* this is what makes you not to see it  */
+/* main {
+  opacity: 0;
+} */
+
+.money-section {
+  display: flex;
+  margin-top: 20px;
+  justify-content: center;
+  gap: 30px;
+}
+
+@media screen and (max-width: 751px) {
+  .money-section {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+.money {
+  background-color: #f3f3f3;
+  overflow: scroll;
+  border-radius: 10px;
+  height: 60vh;
+  max-width: 600px;
+  width: 100%;
+}
+
+.transaction-row {
+  display: flex;
+  align-items: center;
+  padding: 20px 50px;
+  border-bottom: 1px solid #644c4c;
+}
+
+.deposit-transactions {
+  padding: 2px;
+  color: white;
+  border-radius: 13px;
+  margin-right: 40px;
+  font-size: 11px;
+}
+
+.transaction-type-deposit {
+  background-color: #f7495d;
+}
+
+.transaction-type-withdrawal {
+  background-color: rgb(111, 204, 112);
+}
+
+/* .withdraw-transactions {
+ 
+  color: white;
+  padding: 1px;
+  border-radius: 13px;
+  margin-right: 40px;
+  font-size: 11px;
+} */
+
+.transaction-date {
+  font-size: 11px;
+}
+
+.transaction-amount {
+  margin-left: auto;
+  font-size: 17px;
+}
+
+/* right side */
+
+.descriptions {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.transfer,
+.request,
+.close {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 10px 20px;
+  background-color: #ffbd03;
+  border-radius: 20px;
+  max-width: 650px;
+  width: 100%;
+}
+
+.transfer-form,
+.request-form,
+.close-form {
+  display: flex;
+  align-items: flex-start;
+}
+.forms {
+  display: flex;
+  align-items: flex-start; /* keeps button aligned with inputs at the top */
+  gap: 10px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+.form-label {
+  margin-top: 5px;
+}
+
+.recipient,
+.amount {
+  padding: 9px 0;
+  border: none;
+  outline: none;
+  border-radius: 40px;
+  max-width: 150px;
+
+  text-align: center;
+}
+
+.request {
+  background-color: rgb(111, 204, 112);
+}
+.close {
+  background-color: #f7495d;
+}
+
+.arrow-btn,
+.btn-sort {
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.summary {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+footer {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media screen and (max-width: 750) {
+  footer {
+    flex-direction: column;
+  }
+}
+
+.summary-value-out {
+  color: #f7495d;
+  font-size: 30px;
+  margin-right: 20px;
+}
+
+.summary-value-in,
+.summary-value-interest {
+  color: rgb(111, 204, 112);
+  font-size: 30px;
+  margin-right: 10px;
+}
+
+.btn-sort {
+  padding: 10px 20px;
+}
+
+.timer {
+  font-weight: 700px;
+}

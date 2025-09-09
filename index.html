@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>U-KASH Bank</title>
+
+    <!-- FONT AWESOME CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <p class="welcome">Login to get started</p>
+      <img class="logo-img" src="assets/U-kash logo.png " alt="logo image" />
+      <div class="login-btns">
+        <input type="text" placeholder="User" class="login login-user" />
+        <input
+          type="password"
+          placeholder="Pin"
+          maxlength="4"
+          class="login login-pin"
+        />
+        <i class="fa fa-arrow-right" aria-hidden="true"></i>
+      </div>
+    </header>
+    <main>
+      <div class="welcome-balance">
+        <div>
+          <p class="login-text">
+            Current balance <br />
+            <span class="login-date"> As of 31/08/2025 , 09:30</span>
+          </p>
+        </div>
+        <div><p class="bal-value">0000&euro;</p></div>
+      </div>
+
+      <div class="money-section">
+        <!-- TRANSACTION,DATE AND DESCRIPTIONS -->
+        <div class="money movements">
+          <!-- deposit -->
+          <div class="transaction-row">
+            <div class="deposit-transactions transaction-type-deposit">
+              8 DEPOSITS
+            </div>
+            <div class="transaction-date">12/03/2020</div>
+            <div class="transaction-amount">4000&euro;</div>
+          </div>
+
+          <!-- withdraw -->
+          <div class="transaction-row">
+            <div class="deposit-transactions transaction-type-withdrawal">
+              6 WITHDRAWALS
+            </div>
+            <div class="transaction-date">23/12/2019</div>
+            <div class="transaction-amount">-378&euro;</div>
+          </div>
+
+          <!-- <div class="transaction-row">
+            <div class="deposit-transactions">7 DEPOSITS</div>
+            <div class="transaction-date">12/03/2020</div>
+            <div class="transaction-amount">1300,59&euro;</div>
+          </div> -->
+          <!-- 
+          <div class="transaction-row">
+            <div class="deposit-transactions">7 DEPOSITS</div>
+            <div class="transaction-date">12/03/2020</div>
+            <div class="transaction-amount">1300,59&euro;</div>
+          </div> -->
+
+          <!-- withdraw
+          <div class="transaction-row">
+            <div class="withdraw-transactions">6 WITHDRAWALS</div>
+            <div class="transaction-date">23/12/2019</div>
+            <div class="transaction-amount">133,90&euro;</div>
+          </div>
+          <div class="transaction-row">
+            <div class="withdraw-transactions">6 WITHDRAWALS</div>
+            <div class="transaction-date">23/12/2019</div>
+            <div class="transaction-amount">133,90&euro;</div>
+          </div> -->
+        </div>
+
+        <!-- ACTUAL DESCRIPTION OF TRANSCTIONS  -->
+        <div class="descriptions">
+          <!-- TRANSFERS -->
+          <div class="transfer">
+            <h2>Transfer Money</h2>
+            <form class="forms transfer-form">
+              <div class="form-group">
+                <input type="text" class="recipient transfer-to" />
+                <label class="form-label">Transfer to</label>
+              </div>
+
+              <div class="form-group">
+                <input type="number" class="amount transfer-amount" />
+
+                <label class="form-label">Amount</label>
+              </div>
+
+              <div class="div">
+                <button class="arrow-btn">
+                  <i class="fa-solid fa-arrow-right transfer-btn"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- LOANS-->
+          <div class="request">
+            <h2>Request loan</h2>
+            <form class="forms request-form">
+              <div class="form-group">
+                <input type="number" class="amount loan-amount" />
+                <label class="form-label">Amount</label>
+              </div>
+              <div>
+                <button class="arrow-btn">
+                  <i class="fa-solid fa-arrow-right loan-btn"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+          <!-- CLOSE  -->
+          <div class="close">
+            <h2>Close Account</h2>
+            <form class="forms close-form">
+              <div class="form-group">
+                <input type="text" class="recipient close-acc-name" />
+
+                <label class="form-label">Confirm User</label>
+              </div>
+
+              <div class="form-group">
+                <input type="text" class="amount close-pin" maxlength="6" />
+
+                <label class="form-label">Confirm PIN</label>
+              </div>
+
+              <button class="arrow-btn">
+                <i class="fa-solid fa-arrow-right close-btn"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="summary">
+        <p class="summary-label">In</p>
+        <p class="summary-value-in">0000€</p>
+        <p class="summary-label">Out</p>
+        <p class="summary-value summary-value-out">0000€</p>
+        <p class="summary-label">Interest</p>
+        <p class="summary-value summary-value-interest">0000€</p>
+        <button class="btn-sort">
+          <i class="fa fa-long-arrow-down" aria-hidden="true"></i> SORT
+        </button>
+      </div>
+
+      <div>You will be logged out in <span class="timer">10:00</span></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
